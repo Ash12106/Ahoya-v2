@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "FastAPI foundation for the Ahoya community platform"
 requires-python = ">=3.12,<3.13"
 dependencies = [
-  "fastapi==0.165.0",
+  "fastapi==0.165.1",
   "PyJWT[crypto]==2.15.1",
   "cryptography==50.0.2",
   "pydantic-settings==2.16.3",
