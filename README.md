@@ -1,6 +1,6 @@
 # Ahoya
 
-Ahoya is a fresh-start community platform repository. Phase 0 provides a secure FastAPI and MongoDB API foundation, a clean Next.js shell, local Docker Compose, and CI. It does not import the previous WordPress site.
+Ahoya is a community platform rebuilt from scratch on my own stack: Next.js, FastAPI and MongoDB, with Google login and Cloudflare R2. The build is complete and verified, with 174 tests passing. Deployment is in progress. It does not import the previous WordPress site.
 
 ## Stack
 
